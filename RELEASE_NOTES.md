@@ -1,5 +1,17 @@
 # Release Notes
 
+## v1.7.0 — Lower-Latency Encoding & Frame Rate per Display
+
+**Release Date:** December 21, 2026
+
+- **Lower-Latency Software Encoding** — When no hardware encoder is available, SideDisplay now uses the H.264 encoder built into Windows. Mouse movement, scrolling and typing follow on screen almost instantly, where they could lag noticeably before.
+- **Frame Rate per Display** — Each display now has a Frame rate slider in its settings: 15, 20, 30, 45 or 60 frames per second (30 by default). Choose 60 for smoother motion, or a lower rate for slow Wi-Fi and mostly still content.
+- **New Purchase and My Orders Pages** — Purchase opens the new SideDisplay checkout page (in Korean or Japanese when Windows uses that language), and My Orders opens the new license page where you can look up your purchases.
+- **Smaller Install** — The video libraries now contain only the parts SideDisplay uses, making the installation about 100 MB smaller.
+- **Security Update** — The streaming (WebRTC) library is updated to fix two known security issues.
+
+---
+
 ## v1.6.0 — Hotspot Without Internet & Connection Modes
 
 **Release Date:** June 3, 2026
